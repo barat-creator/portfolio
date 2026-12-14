@@ -10,11 +10,11 @@
 
 *Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. 
-2. 
-3. 
-4. 
-5. 
+1. SEDIBIOC-1 : expliquer des processus biochimique
+2. PETRMAGMMETA-1 : identifie/classer des roches métamorphiqe et magmatique
+3. SEDIPHYS-2 : Décrire une série sédimentaire et reconstituer les environnements de dépôt
+4. GEOLSTRU-3 : Créer des coupes géologique
+5. CAMPSTRASEDI-3 : documenter un travail de terrain 
 
 ---
 
