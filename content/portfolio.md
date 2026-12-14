@@ -24,9 +24,9 @@
 
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |---|---|---|---|
-| Compétence 1 |  |  |  |
-| Compétence 2  |  |  |  |
-|  Compétence 3 |  |  |  |
+| CAMPSTRASEDI-3 : Organiser et documenter un travail de terrain sur plusieurs jours | Rendu de terrain fait tout au long du camp de terrain sous la forme de rapport et de cartes géologique | Choix dans l'interprétation des données récoltées sur le terrain pour l'élaboration de la carte détaillés dans le rapport, ces chois ont été fait pour garder de la cohérence entre la cartes, les données et les coupes géologiques | Rapport sous forme de pdf |
+| GEOLSTRU-3 : Créer des coupes géologique  | Différentes coupes géologiques fait sous format papier tout au long du cursus | Encore une fois, l'interpretation a été un choix important afin de créer une coupe géologique cohérente à partir d'une carte géologique | Coupes géologiques sous format papier |
+|  MINEOPTI-2 : Déterminer des minéraux en lame mince au microscope polarisant | Carnet de TP élaborer tout au long du semestre avec touts les observations et méthode d'identification | Choix du format du carnet, des règles d'identification à retenir | Carnet sous format de livre |
 |  Compétence 4 (hors cursus) |  |  |  |
 ---
 
