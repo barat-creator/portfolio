@@ -20,7 +20,7 @@ site:
     hide_footer_links: true
     # favicon: favicon.ico
     logo: content/other/site_logo.png
-    logo_text: "Nathan BARATA-GERALDES"
+    logo_text: "Projet de géoinformatique II de Nathan BARATA-GERALDES"
   nav: []
   parts: 
     footer: []
