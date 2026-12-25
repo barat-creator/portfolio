@@ -34,9 +34,11 @@ La chaîne est automatisée dans QGIS avec le Modeleur graphique (chaine_carrier
 Classification binaire (label = 1 carrière, 0 pseudo-absence) à partir de dist_bati, dist_eau, alt_moy, amplitude, pente_approx et calcaire. On compare une régression logistique (variables standardisées) et une forêt aléatoire (300 arbres). Le territoire est découpé en blocs de 10 km (70 % pour l’entraînement, 30 % pour le test) : des points voisins se ressemblent, un tirage au hasard serait trop optimiste. Le notebook maître est reproductible (graine 42, chemins relatifs, environment.yml).
 ## 3. Résultats
 ### 3.1 Performance des modèles
-Modèle	Exactitude	Précision	Sensibilité	F1	AUC
-Régression logistique (provisoire)	0,66	0,00	0,00	0,00	0,50
-Forêt aléatoire (provisoire)	0,62	0,45	0,56	0,50	0,69
+| Modèle | Exactitude	| Précision	| Sensibilité	| F1	| AUC |
+|---|---|---|---|---|---|
+| Régression logistique (provisoire)	| 0,66	| 0,00	| 0,00	| 0,00	| 0,50 |
+|Forêt aléatoire (provisoire)	| 0,62	| 0,45	| 0,56	| 0,50	| 0,69 |
+
 Le jeu de test compte [valeur] points, dont [valeur] % de carrières ; un modèle naïf aurait une exactitude de [valeur]. La régression logistique classe tout en « absence » (AUC de 0,50). La forêt aléatoire détecte un signal modeste (AUC de 0,69) ; son exactitude est inférieure à celle du modèle naïf parce que le jeu de test est déséquilibré, donc l’AUC est la métrique la plus informative. Modèle retenu : [forêt aléatoire / à confirmer après le diagnostic].
 [Variables importantes : [variable 1], [variable 2] (importance [valeur]). Commenter par rapport aux hypothèses 1 à 3.]
 ### 3.2 Carte des prédictions et fiabilité (figures 2 et 3)
