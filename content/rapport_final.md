@@ -42,10 +42,14 @@ Le jeu de test compte 74 points, dont 34 % de carrières. La régression logisti
 ### 3.2 Carte des prédictions et fiabilité (figures 2 et 3)
 <img width="741" height="891" alt="image" src="https://github.com/user-attachments/assets/6db67bc0-d20c-4991-9eab-1d651240760e" />
 <img width="670" height="791" alt="image" src="https://github.com/user-attachments/assets/6e5281db-76d3-4f41-a80b-c56854e5c6b9" />
+
 Le modèle donne en chaque point de la grille une probabilité relative de carrière : elle classe les terrains entre eux, sans donner la probabilité réelle d’ouverture (autant de pseudo-absences que de carrières). L’incertitude est quantifiée par prédiction conforme, choisie plutôt qu’un intervalle de confiance parce que la carte est faite de prédictions individuelles. Avec une couverture de 95 % (ALPHA = 0,005), on obtient q̂ = 0.825 : 15 % de la zone est classée « carrière », 33 % « absence » et 52 % « incertain ».
+
 ### 3.3 Zones candidates (figure 4)
 <img width="744" height="891" alt="image" src="https://github.com/user-attachments/assets/f6497936-1983-4653-88f7-763e7a96c60a" />
+
 On retire des points « carrière » ceux situés dans une zone protégée ou à moins de 80 m des bâtiments, puis on regroupe les points voisins en polygones de plus de 1019 ha ce qui signifie qu'il reste alors 1019 zones candidates, soit 163.04 km² (6 % de la zone d’étude).
+
 ### 3.4 Résidus (figure 5)
 <img width="917" height="899" alt="image" src="https://github.com/user-attachments/assets/c2b1c389-61bc-497d-b479-ce67c9104d15" />
 La carte montre une répartition hétérogène des erreurs du modèle de forêt aléatoire sur l'ensemble de la zone d'étude. Les erreurs positives (rouge) indiquent une sous-estimation des probabilités de présence des carrières, tandis que les erreurs négatives (bleu) traduisent une surestimation. Aucun gradient spatial marqué ne semble se dégager, les erreurs étant dispersées dans les différents secteurs. Le modèle présente donc un comportement relativement homogène à l'échelle du territoire, malgré certaines difficultés locales de prédiction. Ces résultats soulignent les limites du modèle et la nécessité d'interpréter les probabilités prédites avec prudence
