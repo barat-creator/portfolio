@@ -62,7 +62,7 @@ La carte montre une répartition hétérogène des erreurs du modèle de forêt 
 Le pouvoir prédictif du modèle reste modeste (AUC de 0,69), notamment en raison des limites des variables disponibles, qui décrivent imparfaitement les facteurs déterminant l'implantation des carrières. De plus, l'absence de données routières, la prédominance du calcaire et la faible taille du jeu de test (74 points) limitent la fiabilité des prédictions. Cette carte ne remplace donc ni une étude d'impact ni l'avis des acteurs locaux.
 
 ## 4. Données et métadonnées
-Projet empaqueté : [lien OneDrive](https://unils-my.sharepoint.com/:u:/r/personal/nathan_barata-geraldes_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fnathan%5Fbarata%2Dgeraldes%5Funil%5Fch%2FDocuments%2FNathan%5FBARATA%2DGERALDES%5Fprojet%2Ezip&parent=%2Fpersonal%2Fnathan%5Fbarata%2Dgeraldes%5Funil%5Fch%2FDocuments&share=cQrLr2wQ1hnbRKAV2DcXgQDKEgUBzYVXJTszNCe3TcWf%2DnjuSA), nom_prenom_projet.zip contenant le GeoPackage (source_, temp_, input_, results_), le notebook, le README, le projet QGIS et le modèle .model3.
+Projet empaqueté : [lien OneDrive](https://unils-my.sharepoint.com/:u:/r/personal/nathan_barata-geraldes_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fnathan%5Fbarata%2Dgeraldes%5Funil%5Fch%2FDocuments%2FNathan%5FBARATA%2DGERALDES%5Fprojet%2Ezip&parent=%2Fpersonal%2Fnathan%5Fbarata%2Dgeraldes%5Funil%5Fch%2FDocuments&share=cQrLr2wQ1hnbRKAV2DcXgQDKEgUBzYVXJTszNCe3TcWf%2DnjuSA), Nathan_BARATA-GERALDES_projet.zip contenant le GeoPackage (source_, temp_, input_, results_), le notebook, le README, le projet QGIS et le modèle .model3.
 
 
 #### Annexes
