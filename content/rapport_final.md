@@ -66,5 +66,7 @@ Projet empaqueté : [lien OneDrive](https://unils-my.sharepoint.com/:u:/r/person
 
 
 #### Annexes
-Annexe A. Schéma de la chaîne de pré-traitements (ovales bleus : données sources ; rectangles jaunes : opérations ; ovales verts : données transformées). [Insérer le PDF du schéma.]
+Annexe A. Schéma de la chaîne de pré-traitements 
+
+<img width="1167" height="512" alt="Capture d&#39;écran 2026-12-28 161359" src="https://github.com/user-attachments/assets/db12e8ee-2252-4b04-b242-619a6c4a3fa1" />
 
