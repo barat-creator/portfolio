@@ -53,12 +53,15 @@ On retire des points « carrière » ceux situés dans une zone protégée ou à
 ### 3.4 Résidus (figure 5)
 <img width="917" height="899" alt="image" src="https://github.com/user-attachments/assets/c2b1c389-61bc-497d-b479-ce67c9104d15" />
 La carte montre une répartition hétérogène des erreurs du modèle de forêt aléatoire sur l'ensemble de la zone d'étude. Les erreurs positives (rouge) indiquent une sous-estimation des probabilités de présence des carrières, tandis que les erreurs négatives (bleu) traduisent une surestimation. Aucun gradient spatial marqué ne semble se dégager, les erreurs étant dispersées dans les différents secteurs. Le modèle présente donc un comportement relativement homogène à l'échelle du territoire, malgré certaines difficultés locales de prédiction. Ces résultats soulignent les limites du modèle et la nécessité d'interpréter les probabilités prédites avec prudence
+
 ### 3.5 Limites et écarts avec les attentes
-[En 1 à 2 phrases : le pouvoir prédictif est modeste (AUC de 0,69) ; les variables disponibles (relief approché, calcaire, distances) décrivent mal ce qui détermine une carrière (qualité de la ressource, foncier, desserte, demande locale) ; presque tout le sous-sol est calcaire ; pas de routes dans les données ; jeu de test de [valeur] points, donc seuils instables.] Cette carte ne remplace ni une étude d’impact ni l’avis des acteurs locaux.
+Le pouvoir prédictif du modèle reste modeste (AUC de 0,69), notamment en raison des limites des variables disponibles, qui décrivent imparfaitement les facteurs déterminant l'implantation des carrières. De plus, l'absence de données routières, la prédominance du calcaire et la faible taille du jeu de test (74 points) limitent la fiabilité des prédictions. Cette carte ne remplace donc ni une étude d'impact ni l'avis des acteurs locaux.
+
 ## 4. Données et métadonnées
 Projet empaqueté : [lien OneDrive], nom_prenom_projet.zip ([valeur] Mo, moins de 2 Go) : GeoPackage (source_, temp_, input_, results_), notebook maître, README, environment.yml, projet QGIS et modèle .model3.
 Principes FAIR. Findable : couches nommées clairement, README et métadonnées. Accessible : lien de partage, sources ouvertes avec leur URL. Interoperable : GeoPackage, EPSG:2154. Reusable : licences indiquées, versions figées, graine fixée, chemins relatifs.
 Métadonnées des couches. Chaque couche porte un titre, une description, la source et la date de téléchargement, le SCR, l’emprise et la licence (dans QGIS : Propriétés de la couche > Métadonnées).
+
 #### Annexes
 Annexe A. Schéma de la chaîne de pré-traitements (ovales bleus : données sources ; rectangles jaunes : opérations ; ovales verts : données transformées). [Insérer le PDF du schéma.]
 
