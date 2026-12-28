@@ -56,7 +56,9 @@ Le modèle donne en chaque point de la grille une probabilité relative de carri
 ### 3.3 Zones candidates (figure 4)
 <img width="744" height="891" alt="image" src="https://github.com/user-attachments/assets/f6497936-1983-4653-88f7-763e7a96c60a" />
 
-On retire des points « carrière » ceux situés dans une zone protégée ou à moins de 80 m des bâtiments, puis on regroupe les points voisins en polygones de plus de 1019 ha ce qui signifie qu'il reste alors 1019 zones candidates, soit 163.04 km² (6 % de la zone d’étude).
+On retire des points « carrière » situés dans une zone protégée ou à moins de 80 m des bâtiments, puis on regroupe les points voisins en plusieurs poibts représentant un zone de plus de 1019 ha au total ce qui signifie qu'il reste alors 1019 zones candidates, soit 163.04 km² (6 % de la zone d’étude).
+
+On peux à présent analyser la carte et remarqué qu'il y a énormément de zone candidate ce qui confirme une de nos hypoyhèse.
 
 ### 3.4 Résidus (figure 5)
 <img width="917" height="899" alt="image" src="https://github.com/user-attachments/assets/c2b1c389-61bc-497d-b479-ce67c9104d15" />
