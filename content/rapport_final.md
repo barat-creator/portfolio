@@ -1,7 +1,7 @@
 # Rapport final
 ## 1. Contexte et objectifs
 ### Contexte
-Les départements du Doubs et du Jura reposent sur des roches calcaires. Ce sont donc des départements propices à l’exploitation de carrière tout en respectant les zones protégées et les zones habitées.
+J'ai choisis la zone d'étude sur les départements du Doubs et du Jura car c'est ma régions et il repose sur des roches calcaires. Ce sont donc des départements propices à l’exploitation de carrière tout en respectant les zones protégées et les zones habitées.
 ### Question de recherche 
 Quels secteurs du Doubs et du Jura présentent des caractéristiques géologiques et topographiques proches de celles des carrières existantes, pour être candidates comme zones de possibles nouvelles carrières ?
 ### Objectifs 
@@ -25,6 +25,10 @@ Fig. 1 : carrières, zones protégées et captages. Fig. 2 : probabilité relati
 8.	Plans d’eau de France : Système d’Information sur l’Eau, vecteur (polygones), téléchargés le 16.11.2026, Licence Ouverte 2.0, [Plans d'eau en France](https://www.google.com/url?q=https%3A%2F%2Fwww.data.gouv.fr%2Fapi%2F1%2Fdatasets%2Fr%2Fde9626de-39fa-426c-a8fd-2e40c80cfbca).
 9.   Zones protégées : DREAL Bourgogne-Franche-Comté, vecteur (polygones), téléchargées le 08.12.2026, Licence Ouverte 2.0, [Zones protégées](https://www.google.com/url?q=https%3A%2F%2Fckan2.data.arnia-bfc.fr%2Fdataset%2Fnatura-2000-zones-speciales-de-conservation-zsc-directive-habitats-en-bourgogne-franche-comte%23).
 
+Figure 1 : carrières, zones protégées et captages
+<img width="741" height="891" alt="image" src="https://github.com/user-attachments/assets/e6be7204-565d-485d-b115-9aba72739f11" />
+
+
 #### Incertitude de mesure.
 Position (carrières, bâti, cours d’eau) : ± 10 m. Géologie au 1/50 000 : environ 10 m de précision graphique (0,2 mm), limites ± 10 m ; l’attribut « calcaire » est qualitatif.
 ### 2.2 Chaîne de pré-traitements
@@ -42,7 +46,8 @@ Classification binaire (label = 1 carrière, 0 pseudo-absence) à partir de dist
 
 Le jeu de test compte 74 points, dont 34 % de carrières. La régression logistique classe tout en « absence » (AUC de 0,50). La forêt aléatoire détecte un signal modeste (AUC de 0,69) ; son exactitude est inférieure à celle du modèle naïf parce que le jeu de test est déséquilibré, donc l’AUC est la métrique la plus informative. Modèle retenu : forêt aléatoire
 ### 3.2 Carte des prédictions et fiabilité (figures 2 et 3)
-<img width="741" height="891" alt="image" src="https://github.com/user-attachments/assets/6db67bc0-d20c-4991-9eab-1d651240760e" />
+<img width="876" height="899" alt="image" src="https://github.com/user-attachments/assets/e39823f5-89ec-462e-b872-a78f843638cf" />
+
 <img width="670" height="791" alt="image" src="https://github.com/user-attachments/assets/6e5281db-76d3-4f41-a80b-c56854e5c6b9" />
 
 Le modèle donne en chaque point de la grille une probabilité relative de carrière : elle classe les terrains entre eux, sans donner la probabilité réelle d’ouverture (autant de pseudo-absences que de carrières). L’incertitude est quantifiée par prédiction conforme, choisie plutôt qu’un intervalle de confiance parce que la carte est faite de prédictions individuelles. Avec une couverture de 95 % (ALPHA = 0,005), on obtient q̂ = 0.825 : 15 % de la zone est classée « carrière », 33 % « absence » et 52 % « incertain ».
