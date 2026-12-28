@@ -26,6 +26,7 @@ Fig. 1 : carrières, zones protégées et captages. Fig. 2 : probabilité relati
 9.   Zones protégées : DREAL Bourgogne-Franche-Comté, vecteur (polygones), téléchargées le 08.12.2026, Licence Ouverte 2.0, [Zones protégées](https://www.google.com/url?q=https%3A%2F%2Fckan2.data.arnia-bfc.fr%2Fdataset%2Fnatura-2000-zones-speciales-de-conservation-zsc-directive-habitats-en-bourgogne-franche-comte%23).
 
 Figure 1 : carrières, zones protégées et captages
+
 <img width="741" height="891" alt="image" src="https://github.com/user-attachments/assets/e6be7204-565d-485d-b115-9aba72739f11" />
 
 
