@@ -53,6 +53,7 @@ On retire des points « carrière » ceux situés dans une zone protégée ou à
 ### 3.4 Résidus (figure 5)
 <img width="917" height="899" alt="image" src="https://github.com/user-attachments/assets/c2b1c389-61bc-497d-b479-ce67c9104d15" />
 
+
 La carte montre une répartition hétérogène des erreurs du modèle de forêt aléatoire sur l'ensemble de la zone d'étude. Les erreurs positives (rouge) indiquent une sous-estimation des probabilités de présence des carrières, tandis que les erreurs négatives (bleu) traduisent une surestimation. Aucun gradient spatial marqué ne semble se dégager, les erreurs étant dispersées dans les différents secteurs. Le modèle présente donc un comportement relativement homogène à l'échelle du territoire, malgré certaines difficultés locales de prédiction. Ces résultats soulignent les limites du modèle et la nécessité d'interpréter les probabilités prédites avec prudence
 
 ### 3.5 Limites et écarts avec les attentes
