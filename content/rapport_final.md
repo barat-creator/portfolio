@@ -60,9 +60,8 @@ La carte montre une répartition hétérogène des erreurs du modèle de forêt 
 Le pouvoir prédictif du modèle reste modeste (AUC de 0,69), notamment en raison des limites des variables disponibles, qui décrivent imparfaitement les facteurs déterminant l'implantation des carrières. De plus, l'absence de données routières, la prédominance du calcaire et la faible taille du jeu de test (74 points) limitent la fiabilité des prédictions. Cette carte ne remplace donc ni une étude d'impact ni l'avis des acteurs locaux.
 
 ## 4. Données et métadonnées
-Projet empaqueté : [lien OneDrive], nom_prenom_projet.zip ([valeur] Mo, moins de 2 Go) : GeoPackage (source_, temp_, input_, results_), notebook maître, README, environment.yml, projet QGIS et modèle .model3.
-Principes FAIR. Findable : couches nommées clairement, README et métadonnées. Accessible : lien de partage, sources ouvertes avec leur URL. Interoperable : GeoPackage, EPSG:2154. Reusable : licences indiquées, versions figées, graine fixée, chemins relatifs.
-Métadonnées des couches. Chaque couche porte un titre, une description, la source et la date de téléchargement, le SCR, l’emprise et la licence (dans QGIS : Propriétés de la couche > Métadonnées).
+Projet empaqueté : [lien OneDrive](https://unils-my.sharepoint.com/:u:/r/personal/nathan_barata-geraldes_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fnathan%5Fbarata%2Dgeraldes%5Funil%5Fch%2FDocuments%2FNathan%5FBARATA%2DGERALDES%5Fprojet%2Ezip&parent=%2Fpersonal%2Fnathan%5Fbarata%2Dgeraldes%5Funil%5Fch%2FDocuments&share=cQrLr2wQ1hnbRKAV2DcXgQDKEgUBzYVXJTszNCe3TcWf%2DnjuSA), nom_prenom_projet.zip contenant le GeoPackage (source_, temp_, input_, results_), le notebook, le README, le projet QGIS et le modèle .model3.
+
 
 #### Annexes
 Annexe A. Schéma de la chaîne de pré-traitements (ovales bleus : données sources ; rectangles jaunes : opérations ; ovales verts : données transformées). [Insérer le PDF du schéma.]
